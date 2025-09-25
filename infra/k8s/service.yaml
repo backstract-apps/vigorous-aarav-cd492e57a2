@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: vigorous-aarav-cd492e57a2-srv
+spec:
+  selector:
+    app: vigorous-aarav-cd492e57a2
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
